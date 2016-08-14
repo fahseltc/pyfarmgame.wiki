@@ -1,7 +1,3 @@
-Welcome to the pyfarmgame wiki!
-
-## Inspiration
-
 Games are about evoking emotions, so I am basing this game off things that make me feel interesting emotions.
 
 The first one is a poem about gardening as a metaphor for life:
